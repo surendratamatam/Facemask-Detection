@@ -1,7 +1,7 @@
 # 😷 Face Mask Detector using Python
 
 Real-time face mask detection using OpenCV, TensorFlow/Keras and MobileNetV2.
-Developed and maintained by **YOUR NAME**. Originally started as a B.Tech (Information Technology) mini project at Sree Vidyanikethan Engineering College, 2022–23.
+Developed and maintained by **SURENDRA BABU TAMATAM**. Originally started as a B.Tech (Computer Science Engineering and Information Technology) mini project at Sree Vidyanikethan Engineering College, 2022–23.
 
 ![Demo](assets/demo.gif)
 
@@ -67,8 +67,8 @@ See [dataset/README.md](dataset/README.md).
 [Mini Project Report (PDF)](docs/Mini_Project_Report.pdf)
 
 ## 👤 Author
-**YOUR NAME**
-[GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+**TAMATAM SURENDRA BABU**
+[GitHub](https://github.com/surendratamatam) · [LinkedIn](https://www.linkedin.com/in/surendra-babu-tamatam-042180219/) · your.royalsurendra853@gmail.com
 
 ## 🙏 Acknowledgements
 The approach is based on the PyImageSearch face mask detection tutorial and
