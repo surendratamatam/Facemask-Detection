@@ -67,7 +67,7 @@ See [dataset/README.md](dataset/README.md).
 [Mini Project Report (PDF)](docs/Mini_Project_Report.pdf)
 
 ## 👥 Team
-G Ganesh · M Anand Babu · P Vamsi · P Ravi Teja · S Neelesh · T Surendra Babu
+T Surendra Babu
 
 **Guide:** Ms. Ch. Prathima, Assistant Professor, Department of Information Technology
 
