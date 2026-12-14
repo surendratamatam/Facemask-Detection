@@ -68,7 +68,7 @@ See [dataset/README.md](dataset/README.md).
 
 ## 👤 Author
 **TAMATAM SURENDRA BABU**
-[GitHub](https://github.com/surendratamatam) · [LinkedIn](https://www.linkedin.com/in/surendra-babu-tamatam-042180219/) · your.royalsurendra853@gmail.com
+[GitHub](https://github.com/surendratamatam) · [LinkedIn](https://www.linkedin.com/in/surendra-babu-tamatam-042180219/)
 
 ## 🙏 Acknowledgements
 The approach is based on the PyImageSearch face mask detection tutorial and
