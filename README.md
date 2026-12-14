@@ -63,9 +63,6 @@ See [dataset/README.md](dataset/README.md).
 - Alerts, logging and access-control integration
 - Cloud deployment and remote monitoring
 
-## 📄 Full Report
-[Mini Project Report (PDF)](docs/Mini_Project_Report.pdf)
-
 ## 👥 Team
 T Surendra Babu
 
